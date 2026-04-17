@@ -1,0 +1,7 @@
+interface:
+  display_name: "Kaggle Case Study"
+  short_description: "Turn model outputs into publish-ready Kaggle notebooks"
+  default_prompt: "Use $kaggle-case-study to turn this experiment or rough notebook into a fully reproducible, polished Kaggle-grade case study."
+
+policy:
+  allow_implicit_invocation: true
